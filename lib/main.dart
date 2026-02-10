@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:pos_system/screen/addproduct.dart';
+import 'package:pos_system/screen/home_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -30,6 +32,7 @@ class MyApp extends StatelessWidget {
           ),
         ),
       ),
+      home: HomePage(),
     );
   }
 }
